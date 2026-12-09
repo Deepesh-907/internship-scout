@@ -12,7 +12,11 @@
   "last_error": "'str' object has no attribute 'get'"
  },
  "linkedin": {
-  "consecutive": 2,
-  "last_error": "HTTP Error 429: Too Many Requests"
+  "consecutive": 3,
+  "last_error": "HTTP Error 429: Request denied"
+ },
+ "netflix": {
+  "consecutive": 1,
+  "last_error": "HTTP Error 429: TOO MANY REQUESTS"
  }
 }
