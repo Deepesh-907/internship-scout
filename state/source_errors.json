@@ -10,5 +10,13 @@
  "yc": {
   "consecutive": 8,
   "last_error": "'str' object has no attribute 'get'"
+ },
+ "amazon": {
+  "consecutive": 1,
+  "last_error": "HTTP Error 503: Service Temporarily Unavailable"
+ },
+ "linkedin": {
+  "consecutive": 1,
+  "last_error": "HTTP Error 429: Too Many Requests"
  }
 }
