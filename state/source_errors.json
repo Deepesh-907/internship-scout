@@ -12,7 +12,7 @@
   "last_error": "'str' object has no attribute 'get'"
  },
  "netflix": {
-  "consecutive": 5,
+  "consecutive": 6,
   "last_error": "HTTP Error 429: TOO MANY REQUESTS"
  }
 }
