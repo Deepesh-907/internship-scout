@@ -14,5 +14,9 @@
  "linkedin": {
   "consecutive": 8,
   "last_error": "HTTP Error 429: Request denied"
+ },
+ "netflix": {
+  "consecutive": 1,
+  "last_error": "HTTP Error 429: TOO MANY REQUESTS"
  }
 }
